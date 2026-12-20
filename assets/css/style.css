@@ -18,11 +18,12 @@
 /* ------------------- VARIABLES ------------------- */
 
 :root {
-  --primary-color: #3f00fd;
-  --secondary-color: #190061;
-  --tertiary-color: #0c0032;
-  --quaternary-color: #240090;
-  --quinary-color: #282828;
+  --quaternary-color: #f2d381;
+  --secondary-color: #f2d381;
+  --tertiary-color: #f2d381;
+  --primary-color: #f2d381;
+  --quinary-color: #3f3011;
+  --o: #ff8300;
 
   --primary-font-color: #ffffff;
 
@@ -39,7 +40,7 @@
 
 html {
   ::selection {
-    color: var(--primary-font-color);
+    color: var(--quinary-color);
     background-color: var(--secondary-color);
   }
 }
@@ -96,7 +97,7 @@ input[type="range"]::-moz-range-track {
 input[type="range"]::-webkit-slider-thumb {
   height: 1rem;
   width: 1rem;
-  background-color: var(--tertiary-color);
+  background-color: var(--quinary-color);
   border-radius: 50%;
   border: 1px solid var(--primary-color);
   /* Center the thumb vertically over the track:
@@ -108,12 +109,13 @@ input[type="range"]::-webkit-slider-thumb {
 input[type="range"]::-moz-range-thumb {
   height: 1rem;
   width: 1rem;
-  background-color: var(--tertiary-color);
+  background-color: var(--quinary-color);
   border-radius: 50%;
   border: 1px solid var(--primary-color);
 }
 
 input[type="checkbox"] {
+  cursor: pointer;
   color: var(--primary-font-color);
   accent-color: var(--primary-color);
 }
@@ -127,7 +129,7 @@ nav {
   justify-content: space-between;
   align-items: center;
   gap: 1rem;
-  color: var(--primary-font-color);
+  color: var(--primary-color);
   width: 100%;
   height: var(--nav-height);
   padding: 0.2rem 20px;
@@ -181,7 +183,7 @@ footer {
   justify-content: flex-start;
   align-items: center;
   gap: 1rem;
-  color: var(--primary-font-color);
+  color: var(--o);
   width: 100%;
   height: var(--nav-height);
   padding: 0.2rem 2rem;
@@ -222,6 +224,7 @@ footer {
     #guesses {
       font-size: 0.6rem;
       font-family: accent, sans-serif;
+      margin-bottom: -0.3rem;
       padding: 0.2rem 0.5rem;
       border-radius: 6px;
     }
@@ -260,6 +263,7 @@ footer {
 
 @media screen and (min-width: 768px) {
   .wrapper {
+    min-width: 525px;
     width: 60vw;
   }
 }
@@ -355,8 +359,24 @@ footer {
   }
 }
 
+#count-label {
+  min-width: 150px;
+
+  @media screen and (min-width: 768px) {
+    min-width: 225px;
+  }
+
+  @media screen and (min-width: 1049px) {
+    min-width: 320px;
+  }
+}
+
 #count-display {
   min-width: 12ch;
+}
+
+.checkbox-label {
+  cursor: pointer;
 }
 
 .card-footer {
@@ -382,7 +402,7 @@ footer {
   background-color: var(--tertiary-color);
   border-radius: 25px;
   box-shadow: rgba(0, 0, 0, 0) 0px 2px 8px 0px;
-  color: whitesmoke;
+  color: var(--quinary-color);
   display: inline-block;
   font-size: 1rem;
   font-family: body, sans-serif;
@@ -404,7 +424,7 @@ footer {
 }
 
 .btn:hover {
-  filter: brightness(1.6);
+  filter: brightness(1.2);
 }
 
 #copy-to-clipboard {
