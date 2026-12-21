@@ -18,12 +18,11 @@
 /* ------------------- VARIABLES ------------------- */
 
 :root {
-  --quaternary-color: #f2d381;
-  --secondary-color: #f2d381;
-  --tertiary-color: #f2d381;
   --primary-color: #f2d381;
+  --secondary-color: var(--primary-color);
+  --tertiary-color: var(--primary-color);
+  --quaternary-color: var(--primary-color);
   --quinary-color: #3f3011;
-  --o: #ff8300;
 
   --primary-font-color: #ffffff;
 
@@ -143,6 +142,7 @@ nav {
 
   h1 {
     font-size: 1.75rem;
+    font-style: oblique;
   }
 
   #github-link {
@@ -183,7 +183,7 @@ footer {
   justify-content: flex-start;
   align-items: center;
   gap: 1rem;
-  color: var(--o);
+  color: var(--primary-font-color);
   width: 100%;
   height: var(--nav-height);
   padding: 0.2rem 2rem;

@@ -31,7 +31,7 @@ window.addEventListener("load", () => {
         const randomKatakanaCharacter =
           window.KATAKANA[Math.floor(Math.random() * KATAKANA.length)];
 
-        ctx.fillStyle = `rgba(242, ${212 - (currentRow + 2)}, ${129 - currentRow}, 0.75)`;
+        ctx.fillStyle = `rgba(242, ${212 - (currentRow + 7)}, ${129 - (currentRow + 7)}, 0.75)`;
         ctx.fillText(
           randomKatakanaCharacter,
           currentColumn * fontSize,
